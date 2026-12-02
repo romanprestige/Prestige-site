@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Work | Prestige Growth Systems</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #C9A23A;
+  --black: #050505;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: white;
+  font-family: 'Montserrat', Arial, sans-serif;
+  text-align: center;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #050505;
+  padding: 22px 10px;
+  border-bottom: 1px solid var(--gold);
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--gold);
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  letter-spacing: 6px;
+  color: var(--gold);
+  margin: 0;
+}
+
+.brand-sub {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-top: 8px;
+}
+
+.gold-line {
+  width: 85px;
+  height: 1px;
+  background: var(--gold);
+  margin: 28px auto;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  color: var(--gold);
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 60px);
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+h2 {
+  font-size: clamp(28px, 5vw, 38px);
+  margin: 15px 0;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+p {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 650px;
+  margin: 15px auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section {
+  margin: 45px auto;
+}
+
+.card {
+  background: #0c0c0c;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 30px 20px;
+  margin: 25px auto;
+  max-width: 750px;
+}
+
+.qr {
+  width: 210px;
+  max-width: 100%;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 20px auto;
+  transition: transform 0.3s;
+}
+
+.qr:hover {
+  transform: scale(1.04);
+}
+
+.btn {
+  display: inline-block;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 15px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin: 15px auto;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: black;
+}
+
+.video-box {
+  background: #050505;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  margin: 25px auto;
+}
+
+.video-box h3 {
+  margin: 10px 0;
+  letter-spacing: 3px;
+}
+
+.video-box p {
+  font-size: 12px;
+}
+
+video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.cta {
+  border-top: 1px solid var(--gold);
+  padding: 40px 10px;
+  margin-top: 45px;
+}
+
+.cta .btn {
+  background: var(--gold);
+  color: black;
+}
+
+footer {
+  border-top: 1px solid #333;
+  padding: 30px 15px;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 1px;
+  line-height: 2;
+}
+
+@media (max-width: 480px) {
+  nav {
+    gap: 20px;
+  }
+
+  .container {
+    padding: 30px 18px;
+  }
+
+  .card {
+    padding: 25px 15px;
+  }
+
+  .brand {
+    font-size: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="portfolio.html" class="active">Our Work</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+<header>
+  <div class="brand">PRESTIGE</div>
+  <div class="brand-sub">GROWTH SYSTEMS</div>
+
+  <div class="gold-line"></div>
+
+  <h1>Our Work.<br>
+  <em>Your Possibilities.</em></h1>
+
+  <p>Built with purpose.<br>
+  Designed to stand apart.</p>
+
+  <div class="gold-line"></div>
+</header>
+
+<section class="section">
+
+  <p class="eyebrow">Featured Projects</p>
+
+  <div class="card">
+
+    <p class="eyebrow">Website Development</p>
+
+    <h2>Alix Hernandez</h2>
+
+    <p>Professional Athlete Website
+    &amp; Sponsorship Platform</p>
+
+    <a href="https://alixhernandezbullbucking.com"
+    target="_blank" rel="noopener noreferrer">
+
+      <img src="Alix-QR.png"
+      class="qr"
+      alt="Scan or tap to visit Alix Hernandez website">
+
+    </a>
+
+    <p>Scan or tap to experience our work.</p>
+
+    <a class="btn"
+    href="https://alixhernandezbullbucking.com"
+    target="_blank" rel="noopener noreferrer">
+      EXPLORE WEBSITE &#8599;
+    </a>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <p class="eyebrow">Prestige Creative Studio</p>
+
+  <h2>Advertising Reimagined</h2>
+
+  <p>Where creativity meets technology.
+  Discover what AI-powered advertising
+  can do for your business.</p>
+
+  <div class="video-box">
+
+    <h3>PRESTIGE</h3>
+
+    <div class="brand-sub">GROWTH SYSTEMS</div>
+
+    <p>15-Second AI Advertising Showcase</p>
+
+    <p>Coming Soon</p>
+
+  </div>
+
+</section>
+
+<section class="cta">
+
+  <h2>Your Business.<br>
+  <em>Our Next Showcase.</em></h2>
+
+  <p>Your website, QR code or marketing video
+  could be featured here as another exceptional
+  creation by Prestige Growth Systems.</p>
+
+  <p>Let us help your business stand out,
+  get noticed and grow.</p>
+
+  <a class="btn" href="index.html#contact">
+    LET'S BUILD YOUR SUCCESS
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+  PRESTIGE GROWTH SYSTEMS<br>
+  Built with Purpose. Designed for Growth.
+</footer>
+
+</body>
+</html>
